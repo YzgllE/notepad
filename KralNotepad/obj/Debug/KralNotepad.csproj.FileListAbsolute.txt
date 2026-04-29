@@ -1,0 +1,10 @@
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\bin\Debug\KralNotepad.exe.config
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\bin\Debug\KralNotepad.exe
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\bin\Debug\KralNotepad.pdb
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\obj\Debug\KralNotepad.csproj.AssemblyReference.cache
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\obj\Debug\KralNotepad.Form1.resources
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\obj\Debug\KralNotepad.Properties.Resources.resources
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\obj\Debug\KralNotepad.csproj.GenerateResource.cache
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\obj\Debug\KralNotepad.csproj.CoreCompileInputs.cache
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\obj\Debug\KralNotepad.exe
+C:\Users\Yusuf Emre\source\repos\KralNotepad\KralNotepad\obj\Debug\KralNotepad.pdb
